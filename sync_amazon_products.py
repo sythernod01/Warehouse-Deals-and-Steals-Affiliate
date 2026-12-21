@@ -16,17 +16,21 @@ SEARCH_TOPICS = [
 ]
 
 def get_access_token():
+    url = "https://creatorsapi.amazon/catalog/v1/oauth/token"
     resp = requests.post(
-        "https://creatorsapi.amazon/catalog/v1/oauth/token",
+        url,
         data={
             "grant_type": "client_credentials",
             "client_id": CREDENTIAL_ID,
             "client_secret": CREDENTIAL_SECRET,
             "scope": "creatorsapi::default",
         },
+        headers={"Content-Type": "application/x-www-form-urlencoded"},
         timeout=20,
     )
-    resp.raise_for_status()
+    if not resp.ok:
+        print(f"Token request failed ({resp.status_code}): {resp.text}")
+        resp.raise_for_status()
     return resp.json()["access_token"]
 
 def search_category(token, category, keywords):
