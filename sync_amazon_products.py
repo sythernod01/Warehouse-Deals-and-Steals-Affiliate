@@ -39,6 +39,7 @@ def search_category(token, category, keywords):
     headers = {
         "Authorization": f"Bearer {token}",
         "Content-Type": "application/json",
+        "x-marketplace": MARKETPLACE,
     }
     payload = {
         "keywords": keywords,
