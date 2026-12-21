@@ -25,7 +25,10 @@ def get_access_token():
             "client_secret": CREDENTIAL_SECRET,
             "scope": "creatorsapi::default",
         },
-        headers={"Content-Type": "application/x-www-form-urlencoded"},
+        headers={
+            "Content-Type": "application/x-www-form-urlencoded",
+            "x-marketplace": MARKETPLACE,
+        },
         timeout=20,
     )
     if not resp.ok:
