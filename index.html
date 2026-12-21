@@ -6,17 +6,21 @@
   <title>Warehouse Deals & Steals — Daily Curated Amazon Finds</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #f8fafc;
-      --surface: #ffffff;
-      --text: #0f172a;
-      --muted: #64748b;
-      --border: #e2e8f0;
-      --accent: #f59e0b;
-      --accent-hover: #d97706;
-      --price: #059669;
+      /* Palette matched to your Warehouse Deals & Steals banner */
+      --bg: #f4f1ec;            /* Warm concrete off-white */
+      --surface: #ffffff;       /* Crisp white cards */
+      --charcoal: #222526;      /* Dark corrugated warehouse door */
+      --charcoal-soft: #323638; /* Hover state */
+      --tan: #b89f7d;           /* Weathered brick / kraft box tan */
+      --red: #a93226;           /* Industrial red awning accent */
+      --red-hover: #8e281e;
+      --text: #1c1f20;
+      --muted: #5f6368;
+      --border: #e0dad1;
+      --price: #1e6b3a;         /* Clean dark forest green for prices */
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -29,10 +33,10 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    /* Header */
+    /* Industrial Charcoal Header */
     header {
-      background: #ffffff;
-      border-bottom: 1px solid var(--border);
+      background: var(--charcoal);
+      border-bottom: 3px solid var(--red);
       position: sticky;
       top: 0;
       z-index: 20;
@@ -41,7 +45,7 @@
     .nav-inner {
       max-width: 1280px;
       margin: 0 auto;
-      padding: 16px 24px;
+      padding: 12px 24px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -51,43 +55,51 @@
 
     .brand {
       display: flex;
-      flex-direction: column;
-    }
-
-    .brand h1 {
-      font-size: 1.35rem;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      color: var(--text);
-    }
-
-    .brand h1 span {
-      color: var(--accent-hover);
-    }
-
-    .brand p {
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
-
-    .nav-actions {
-      display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 14px;
+      text-decoration: none;
+    }
+
+    .brand-logo {
+      height: 52px;
+      width: 52px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 2px solid var(--tan);
+      background: #1a1d1e;
+    }
+
+    .brand-text h1 {
+      font-size: 1.25rem;
+      font-weight: 900;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      color: #ffffff;
+      line-height: 1.15;
+    }
+
+    .brand-text h1 span {
+      color: var(--tan);
+    }
+
+    .brand-text p {
+      font-size: 0.82rem;
+      color: #cbd5e1;
     }
 
     .btn-fb {
-      background: #1877f2;
-      color: #fff;
+      background: var(--red);
+      color: #ffffff;
       text-decoration: none;
-      font-size: 0.875rem;
-      font-weight: 600;
-      padding: 9px 16px;
-      border-radius: 999px;
-      transition: opacity 0.15s ease;
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 9px 18px;
+      border-radius: 8px;
+      border: 1px solid rgba(255,255,255,0.15);
+      transition: background 0.15s ease;
     }
 
-    .btn-fb:hover { opacity: 0.9; }
+    .btn-fb:hover { background: var(--red-hover); }
 
     /* Controls Bar */
     .controls {
@@ -114,17 +126,17 @@
       font-size: 0.85rem;
       font-weight: 600;
       padding: 8px 16px;
-      border-radius: 999px;
+      border-radius: 8px;
       cursor: pointer;
       transition: all 0.15s ease;
     }
 
-    .pill:hover { border-color: #cbd5e1; }
+    .pill:hover { border-color: var(--tan); }
 
     .pill.active {
-      background: var(--text);
+      background: var(--charcoal);
       color: #ffffff;
-      border-color: var(--text);
+      border-color: var(--charcoal);
     }
 
     .search-group {
@@ -138,18 +150,19 @@
       font-size: 0.875rem;
       padding: 9px 14px;
       border: 1px solid var(--border);
-      border-radius: 10px;
+      border-radius: 8px;
       background: var(--surface);
       color: var(--text);
       outline: none;
     }
 
     select:focus, input[type="search"]:focus {
-      border-color: #94a3b8;
+      border-color: var(--tan);
     }
 
     input[type="search"] { width: 220px; }
 
+    /* Meta + Above-the-Fold Disclosure Bar */
     .meta-bar {
       max-width: 1280px;
       margin: 14px auto 0;
@@ -157,7 +170,15 @@
       font-size: 0.8rem;
       color: var(--muted);
       display: flex;
+      align-items: center;
       justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .disclosure-top {
+      color: var(--text);
+      font-weight: 600;
     }
 
     /* Product Grid */
@@ -176,16 +197,17 @@
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 16px;
+      border-radius: 12px;
       overflow: hidden;
       display: flex;
       flex-direction: column;
-      transition: transform 0.18s ease, box-shadow 0.18s ease;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
     }
 
     .card:hover {
       transform: translateY(-3px);
-      box-shadow: 0 12px 24px -8px rgba(15, 23, 42, 0.1);
+      border-color: var(--tan);
+      box-shadow: 0 12px 24px -10px rgba(34, 37, 38, 0.18);
     }
 
     .img-wrap {
@@ -195,7 +217,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      border-bottom: 1px solid #f1f5f9;
+      border-bottom: 1px solid #f0ece4;
     }
 
     .img-wrap img {
@@ -216,17 +238,18 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 8px;
     }
 
     .badge {
       font-size: 0.7rem;
-      font-weight: 700;
+      font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.04em;
-      color: #475569;
-      background: #f1f5f9;
+      color: #ffffff;
+      background: var(--red);
       padding: 4px 8px;
-      border-radius: 6px;
+      border-radius: 5px;
     }
 
     .price {
@@ -246,22 +269,28 @@
       min-height: 2.8em;
     }
 
+    .curated-note {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-top: -4px;
+    }
+
     .cta {
       margin-top: auto;
       display: block;
       text-align: center;
-      background: var(--text);
+      background: var(--charcoal);
       color: #ffffff;
       text-decoration: none;
       font-size: 0.875rem;
-      font-weight: 600;
+      font-weight: 700;
       padding: 10px 14px;
-      border-radius: 10px;
+      border-radius: 8px;
       transition: background 0.15s ease;
     }
 
     .cta:hover {
-      background: var(--accent-hover);
+      background: var(--red);
     }
 
     .empty {
@@ -272,24 +301,33 @@
     }
 
     footer {
-      border-top: 1px solid var(--border);
+      background: var(--charcoal);
+      color: #cbd5e1;
+      border-top: 3px solid var(--tan);
       text-align: center;
-      padding: 24px;
+      padding: 24px 16px;
       font-size: 0.8rem;
-      color: var(--muted);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    footer strong {
+      color: #ffffff;
     }
   </style>
 </head>
 <body>
   <header>
     <div class="nav-inner">
-      <div class="brand">
-        <h1>Warehouse <span>Deals & Steals</span></h1>
-        <p>Curated Amazon finds under $100 • Updated daily</p>
-      </div>
-      <div class="nav-actions">
-        <a class="btn-fb" href="https://www.facebook.com/groups/warehousedealsandsteals" target="_blank" rel="noopener">Join FB Group</a>
-      </div>
+      <a class="brand" href="/">
+        <img class="brand-logo" src="logo.png" alt="Warehouse Deals & Steals" onerror="this.style.display='none'" />
+        <div class="brand-text">
+          <h1>Warehouse <span>Deals & Steals</span></h1>
+          <p>Curated Amazon finds & daily deals</p>
+        </div>
+      </a>
+      <a class="btn-fb" href="https://www.facebook.com/groups/warehousedealsandsteals" target="_blank" rel="noopener">Join FB Group (8K+ Members)</a>
     </div>
   </header>
 
@@ -310,6 +348,7 @@
 
   <div class="meta-bar">
     <span id="itemCount">Loading deals...</span>
+    <span class="disclosure-top">As an Amazon Associate I earn from qualifying purchases.</span>
     <span id="lastUpdated"></span>
   </div>
 
@@ -318,7 +357,8 @@
   </main>
 
   <footer>
-    As an Amazon Associate, Warehouse Deals & Steals earns from qualifying purchases. Prices and availability are subject to change.
+    <p><strong>As an Amazon Associate I earn from qualifying purchases.</strong></p>
+    <p id="footerTimestamp">Product prices and availability are accurate as of the last sync and are subject to change.</p>
   </footer>
 
   <script>
@@ -332,7 +372,12 @@
         const res = await fetch('products.json?t=' + Date.now());
         const data = await res.json();
         allItems = data.items || [];
-        document.getElementById('lastUpdated').textContent = data.updated_at ? `Updated ${data.updated_at}` : '';
+
+        if (data.updated_at) {
+          document.getElementById('lastUpdated').textContent = `Prices as of ${data.updated_at}`;
+          document.getElementById('footerTimestamp').textContent =
+            `Product prices and availability are accurate as of ${data.updated_at} and are subject to change. Any price and availability information displayed on Amazon at the time of purchase will apply.`;
+        }
 
         const cats = [...new Set(allItems.map(i => i.category).filter(Boolean))].sort();
         const select = document.getElementById('categorySelect');
@@ -376,6 +421,9 @@
               <span class="price">$${Number(item.price).toFixed(2)}</span>
             </div>
             <h2 class="title">${item.title || ''}</h2>
+            <p class="curated-note">
+              ${item.note || `${item.category || 'Verified deal'} • Sold by ${item.merchant || 'Amazon'}${item.source ? ` • Via ${item.source}` : ''}`}
+            </p>
             <a class="cta" href="${item.url}" target="_blank" rel="nofollow sponsored noopener">View on Amazon →</a>
           </div>
         </article>
