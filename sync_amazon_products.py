@@ -50,7 +50,7 @@ def search_category(token, category, keywords):
         "resources": [
             "images.primary.large",
             "itemInfo.title",
-            "offers.listings.price",
+            "offersV2.listings.price",
         ],
     }
     resp = requests.post(
@@ -65,7 +65,7 @@ def search_category(token, category, keywords):
     items = []
     for raw in resp.json().get("searchResult", {}).get("items", []):
         price_obj = (
-            raw.get("offers", {})
+            raw.get("offersV2", {})
             .get("listings", [{}])[0]
             .get("price", {})
         )
