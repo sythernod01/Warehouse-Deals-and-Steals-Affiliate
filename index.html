@@ -453,7 +453,8 @@
             ? Math.round(((origNum - priceNum) / origNum) * 100)
             : null
         );
-        const category = escapeHtml(item.category || '');
+        const rawCategory = (item.category || '').trim();
+        const category = /^\d+%\s*off$/i.test(rawCategory) ? '' : escapeHtml(rawCategory);
         const note = escapeHtml(cleanNote(item.note || item.description || ''));
 
         return `
