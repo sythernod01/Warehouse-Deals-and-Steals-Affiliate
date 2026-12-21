@@ -16,7 +16,7 @@ SEARCH_TOPICS = [
 ]
 
 def get_access_token():
-    url = "https://creatorsapi.amazon/catalog/v1/oauth/token"
+    url = "https://api.amazon.com/auth/o2/token"
     resp = requests.post(
         url,
         data={
@@ -27,7 +27,6 @@ def get_access_token():
         },
         headers={
             "Content-Type": "application/x-www-form-urlencoded",
-            "x-marketplace": MARKETPLACE,
         },
         timeout=20,
     )
