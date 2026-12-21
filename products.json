@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21 05:42 UTC",
-  "count": 23,
+  "updated_at": "2026-12-21 20:08 UTC",
+  "count": 26,
   "items": [
     {
       "asin": "B0BKB4JT91",
@@ -12,6 +12,17 @@
       "source": "TechBargains",
       "image": "https://m.media-amazon.com/images/I/41NsQj2BDKL._SL500_.jpg",
       "url": "https://www.amazon.com/dp/B0BKB4JT91?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "asin": "B01IMYIUTI",
+      "title": "National Tree Company Pre-Lit Everyday Collection Christmas Decoration Set | LED Lights, Includes 2 Mini Christmas Trees,1 Wreath, And 1 Garland, Set Of 4, Artificial",
+      "price": 49.99,
+      "discount_pct": 77,
+      "merchant": "Amazon.com",
+      "category": "77% Off",
+      "source": "TechBargains",
+      "image": "https://m.media-amazon.com/images/I/51IAmsyq5VL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B01IMYIUTI?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "asin": "B00JB8Q056",
@@ -34,17 +45,6 @@
       "source": "TechBargains",
       "image": "https://m.media-amazon.com/images/I/41MG7kmu-PL._SL500_.jpg",
       "url": "https://www.amazon.com/dp/B00Q6EH7DW?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "asin": "B01GH5KNR6",
-      "title": "Under Armour Men's Tech Golf Polo , Black (001)/Graphite, Large",
-      "price": 13.81,
-      "discount_pct": 69,
-      "merchant": "Amazon.com",
-      "category": "69% Off",
-      "source": "TechBargains",
-      "image": "https://m.media-amazon.com/images/I/31mS7vJ1XVL._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B01GH5KNR6?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "asin": "B0D7MY1FVZ",
@@ -80,26 +80,48 @@
       "url": "https://www.amazon.com/dp/B09Y9G25CY?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
-      "asin": "B09C13PZX7",
-      "title": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming Mouse, Black | Fastest Gaming Mouse Switch, Chroma RGB Lighting, 26K DPI Optical Sensor, 11 Programmable Buttons, HyperScroll Tilt Wheel",
-      "price": 29.99,
-      "discount_pct": 57,
+      "asin": "B0GMS6RL71",
+      "title": "Iceman by Chefman Trio Ice Cream Maker | No Pre-Freezing with Built-In Compressor | for Ice Cream, Froyo, Sorbet, Sherbet, Italian Ice, Frozen Yogurt & More | (2) 20oz Containers & Lids",
+      "price": 99.99,
+      "discount_pct": 60,
       "merchant": "Amazon.com",
-      "category": "57% Off",
+      "category": "60% Off",
       "source": "TechBargains",
-      "image": "https://m.media-amazon.com/images/I/31N1BZUZLwL._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B09C13PZX7?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+      "image": "https://m.media-amazon.com/images/I/4152kxaxecL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B0GMS6RL71?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
-      "asin": "B07MH8K6M4",
-      "title": "BOSCH ITP2R21B 10-Pack 1 In. Phillips/Square #2 Impact Tough Screwdriving Insert Bits",
-      "price": 4.21,
-      "discount_pct": 55,
+      "asin": "B01GH5KNR6",
+      "title": "Under Armour Men's Tech Golf Polo , Black (001)/Graphite, Large",
+      "price": 17.81,
+      "discount_pct": 60,
       "merchant": "Amazon.com",
-      "category": "55% Off",
+      "category": "60% Off",
       "source": "TechBargains",
-      "image": "https://m.media-amazon.com/images/I/51dc-N1kJgL._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B07MH8K6M4?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+      "image": "https://m.media-amazon.com/images/I/31mS7vJ1XVL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B01GH5KNR6?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "asin": "B08TPLKMYT",
+      "title": "Hasbro Gaming The Game of Life: Super Mario Edition Board Game for Kids Ages 8 and Up, Play Minigames, Collect Stars, Battle Bowser",
+      "price": 12.59,
+      "discount_pct": 58,
+      "merchant": "Amazon.com",
+      "category": "58% Off",
+      "source": "TechBargains",
+      "image": "https://m.media-amazon.com/images/I/51giTjqSGFL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B08TPLKMYT?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "asin": "B0BPRTCJTN",
+      "title": "Honey Maid Graham Crackers, Gingerbread House Cookies, Original | 14.4 Oz, Pack of 3",
+      "price": 6.74,
+      "discount_pct": 53,
+      "merchant": "Amazon.com",
+      "category": "53% Off",
+      "source": "TechBargains",
+      "image": "https://m.media-amazon.com/images/I/51Ckg5uhLmL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B0BPRTCJTN?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "asin": "B0DRW88QG9",
@@ -113,15 +135,15 @@
       "url": "https://www.amazon.com/dp/B0DRW88QG9?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
-      "asin": "B0C9L29ZYS",
-      "title": "Neutrogena Ultra Gentle Daily Face Moisturizer, Fragrance-Free, 3.4 fl. oz | Suitable for Sensitive Skin, Vitamin B3, Pro-Vitamin B5, Vitamin E, Hydrating Moisturizer",
-      "price": 7.29,
+      "asin": "B09C13PZX7",
+      "title": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming Mouse, Black | Fastest Gaming Mouse Switch, Chroma RGB Lighting, 26K DPI Optical Sensor, 11 Programmable Buttons, HyperScroll Tilt Wheel",
+      "price": 34.99,
       "discount_pct": 50,
       "merchant": "Amazon.com",
       "category": "50% Off",
       "source": "TechBargains",
-      "image": "https://m.media-amazon.com/images/I/31yvSIDDmVL._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B0C9L29ZYS?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+      "image": "https://m.media-amazon.com/images/I/31N1BZUZLwL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B09C13PZX7?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "asin": "B0DGRMXS9J",
@@ -135,6 +157,17 @@
       "url": "https://www.amazon.com/dp/B0DGRMXS9J?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
+      "asin": "B004U3Y8SI",
+      "title": "Nature Made Vitamin D3 1000 IU (25 mcg) Softgels, One Per Day, 180 Count | Vitamin D Supplement for Immune, Bone, Teeth and Muscle Health Support, 180 Day Supply",
+      "price": 6.46,
+      "discount_pct": 48,
+      "merchant": "Amazon.com",
+      "category": "48% Off",
+      "source": "TechBargains",
+      "image": "https://m.media-amazon.com/images/I/411ka8o0YuL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B004U3Y8SI?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
       "asin": "B01LCYTTIG",
       "title": "MRS. MEYER'S CLEAN DAY Multi-Surface Cleaner, Peppermint, 16 fl oz | Removes Dirt and Freshens Surfaces, Everyday Use, All-Purpose Cleaner, Cruelty Free, Made with Essential Oils",
       "price": 3.1,
@@ -146,15 +179,15 @@
       "url": "https://www.amazon.com/dp/B01LCYTTIG?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
-      "asin": "B0D14YJVN8",
-      "title": "Old El Paso Taco Sauce - Creamy Queso Dip, 9 oz. (Pack of 2)",
-      "price": 4.0,
-      "discount_pct": 46,
+      "asin": "B0BV17VLYG",
+      "title": "DEWALT 20V MAX Impact Driver, 1/4 Inch, Battery and Charger Included (DCF787D1)",
+      "price": 98.99,
+      "discount_pct": 45,
       "merchant": "Amazon.com",
-      "category": "46% Off",
+      "category": "45% Off",
       "source": "TechBargains",
-      "image": "https://m.media-amazon.com/images/I/51rFr8J6gZL._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B0D14YJVN8?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+      "image": "https://m.media-amazon.com/images/I/41oQqwmQFOL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B0BV17VLYG?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "asin": "B003BMI628",
@@ -179,17 +212,6 @@
       "url": "https://www.amazon.com/dp/B0GXWFVKT5?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
-      "asin": "B09FNVQZXZ",
-      "title": "Dremel EZ728-01 11-Piece EZ Lock\u2122 Cutting Accessory Kit | EZ Lock Cut-Off Wheels and Accessory Case, Rotary Tool Cutting Accessories, Ideal for cutting metals or plastics",
-      "price": 15.98,
-      "discount_pct": 45,
-      "merchant": "Amazon.com",
-      "category": "45% Off",
-      "source": "TechBargains",
-      "image": "https://m.media-amazon.com/images/I/41ArydzJhCL._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B09FNVQZXZ?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
       "asin": "B0DSC8JF59",
       "title": "Garmin Instinct\u00ae 3 AMOLED, Rugged GPS Smartwatch, 45mm, Black | Bright AMOLED Display, Rugged Design, Metal-Reinforced Bezel, 24/7 Health Monitoring, Built-In Flashlight",
       "price": 249.99,
@@ -199,6 +221,17 @@
       "source": "TechBargains",
       "image": "https://m.media-amazon.com/images/I/41-2cfRy7NL._SL500_.jpg",
       "url": "https://www.amazon.com/dp/B0DSC8JF59?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "asin": "B0009H519Y",
+      "title": "Mothers Mag & Aluminum Polish, 10 oz. (05101) | Brilliant Shine, All Uncoated & Unplated Metals Including Aluminum, Stainless Steel Trim and Exhaust Tips, Brass & More",
+      "price": 9.17,
+      "discount_pct": 43,
+      "merchant": "Amazon.com",
+      "category": "43% Off",
+      "source": "TechBargains",
+      "image": "https://m.media-amazon.com/images/I/41KBNMkWcWL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B0009H519Y?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "asin": "B098JFR13L",
@@ -212,15 +245,26 @@
       "url": "https://www.amazon.com/dp/B098JFR13L?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
-      "asin": "B0F6WG7SM9",
-      "title": "PowerA Advantage Wired Controller for Nintendo Switch 2 - Mario Time, Officially Licensed, Hall Effects, Mappable Buttons, Pro Controller, C Button, On-board Audio Controls",
-      "price": 17.19,
-      "discount_pct": 43,
+      "asin": "B0FXBY6BVL",
+      "title": "Chefman CraftBrew Espresso Machine, 15-Bar Pump Digital Espresso Maker w/Steam Wand for Latte & Cappuccino, Compact Espresso Coffee Machine w/ 1.5L Removable Water Reservoir - Stainless Black",
+      "price": 74.99,
+      "discount_pct": 42,
       "merchant": "Amazon.com",
-      "category": "43% Off",
+      "category": "42% Off",
       "source": "TechBargains",
-      "image": "https://m.media-amazon.com/images/I/418SloLX6rL._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B0F6WG7SM9?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+      "image": "https://m.media-amazon.com/images/I/41QsbdGL4OL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B0FXBY6BVL?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "asin": "B0C1KPXPM9",
+      "title": "SAMSUNG 34\" ViewFinity S50GC Series Ultra-WQHD Monitor, 100Hz, 5ms, HDR10, AMD FreeSync, Eye Care, Borderless Design, PIP, PBP, LS34C502GANXZA, 2023, Black",
+      "price": 189.99,
+      "discount_pct": 42,
+      "merchant": "Amazon.com",
+      "category": "42% Off",
+      "source": "TechBargains",
+      "image": "https://m.media-amazon.com/images/I/41tfLoOug7L._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B0C1KPXPM9?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "asin": "B000052YLN",
@@ -232,17 +276,6 @@
       "source": "TechBargains",
       "image": "https://m.media-amazon.com/images/I/415X+6tvqCL._SL500_.jpg",
       "url": "https://www.amazon.com/dp/B000052YLN?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "asin": "B0B31ZWBNL",
-      "title": "WORX Cordless Reciprocating Saw, 20V 13/16-Inch, WX500L.9 | Battery not included, Variable Speed, Pendulum Action, Tool-Free Blade Change, Pivoting Foot Plate and LED Light, PowerShare",
-      "price": 52.79,
-      "discount_pct": 41,
-      "merchant": "Amazon.com",
-      "category": "41% Off",
-      "source": "TechBargains",
-      "image": "https://m.media-amazon.com/images/I/31t6CVctHFL._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B0B31ZWBNL?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "asin": "B0GTRV78C1",
