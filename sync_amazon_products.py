@@ -58,7 +58,9 @@ def search_category(token, category, keywords):
         json=payload,
         timeout=20,
     )
-    resp.raise_for_status()
+    if not resp.ok:
+        print(f"Search failed ({resp.status_code}) for '{keywords}': {resp.text}")
+        resp.raise_for_status()
     items = []
     for raw in resp.json().get("searchResult", {}).get("items", []):
         price_obj = (
