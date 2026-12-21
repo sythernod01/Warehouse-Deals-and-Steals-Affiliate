@@ -69,7 +69,7 @@ def search_category(token, category, keywords):
             .get("listings", [{}])[0]
             .get("price", {})
         )
-        amount = price_obj.get("amount")
+        amount = price_obj.get("money", {}).get("amount") or price_obj.get("amount")
         if amount is None or amount > 100:
             continue
         items.append({
