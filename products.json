@@ -1,0 +1,14 @@
+{
+  "updated_at": "Initial Setup",
+  "items": [
+    {
+      "asin": "B0EXAMPLE1",
+      "title": "Sample Pocket Tech Toy Under $50",
+      "price": 39.99,
+      "category": "Gadgets",
+      "image": "https://via.placeholder.com/400x300/1e293b/fbbf24?text=Warehouse+Deals",
+      "url": "https://www.amazon.com/dp/B0EXAMPLE1?tag=razorreserve-20",
+      "blurb": "Your daily GitHub Action will replace this with live Amazon Creators API products."
+    }
+  ]
+}
