@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-22 17:54 UTC",
-  "count": 29,
+  "updated_at": "2026-12-23 17:47 UTC",
+  "count": 30,
   "items": [
+    {
+      "asin": "B0BKB4JT91",
+      "title": "National Tree Company 6ft Pre-Lit Flocked Acacia Slim Christmas Tree | 250 Clear Lights, 512 Tips, Includes Stand, Artificial, Green",
+      "price": 39.41,
+      "discount_pct": 81,
+      "merchant": "Amazon.com",
+      "category": "81% Off",
+      "source": "TechBargains",
+      "image": "https://m.media-amazon.com/images/I/41NsQj2BDKL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B0BKB4JT91?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+    },
     {
       "asin": "B01IMYIUTI",
       "title": "National Tree Company Pre-Lit Everyday Collection Christmas Decoration Set | LED Lights, Includes 2 Mini Christmas Trees,1 Wreath, And 1 Garland, Set Of 4, Artificial",
@@ -23,17 +34,6 @@
       "source": "TechBargains",
       "image": "https://m.media-amazon.com/images/I/41osLatDcqL._SL500_.jpg",
       "url": "https://www.amazon.com/dp/B00486GE48?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "asin": "B074D82PXS",
-      "title": "National Tree Company 30in Pre-Lit Crestwood Spruce Christmas Wreath | 70 Clear Lights, 200 Tips, Artificial Christmas Decoration With Glitter, Pinecones, Red Berries, Green",
-      "price": 29.99,
-      "discount_pct": 69,
-      "merchant": "Amazon.com",
-      "category": "69% Off",
-      "source": "TechBargains",
-      "image": "https://m.media-amazon.com/images/I/51jkVQcEMLL._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B074D82PXS?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "asin": "B0D7MY1FVZ",
@@ -102,26 +102,15 @@
       "url": "https://www.amazon.com/dp/B01GH5KNR6?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
-      "asin": "B00NU9MJYS",
-      "title": "MRS. MEYER'S CLEAN DAY Liquid Hand Soap, Lemon Verbena, 12.5 fl oz, 3 Pack | Moisturizing Liquid Hand Soap, Softens and Cleans Hands, Cruelty Free, Made with Essential Oils, Olive Oil, and Aloe Vera",
-      "price": 8.16,
+      "asin": "B00AJRKKI6",
+      "title": "Simply Organic Whole Cloves, 2.05 Ounce | Hand-Selected, Intensely Aromatic & Richly Flavored, Non GMO, Non ETO",
+      "price": 4.76,
       "discount_pct": 58,
       "merchant": "Amazon.com",
       "category": "58% Off",
       "source": "TechBargains",
-      "image": "https://m.media-amazon.com/images/I/51wLyi4y6HL._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B00NU9MJYS?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "asin": "B0CX9CJY9N",
-      "title": "LG S95TR 9.1.5 ch. Home Theater Soundbar Up-Firing Wireless Rear Speakers | Dolby Atmos, DTS:X, Wow Orchestra, Wow Interface, AI Room Calibration, 3D Spatial Sound, Wireless Subwoofer",
-      "price": 679.99,
-      "discount_pct": 58,
-      "merchant": "Amazon.com",
-      "category": "58% Off",
-      "source": "TechBargains",
-      "image": "https://m.media-amazon.com/images/I/21q0muh6-SL._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B0CX9CJY9N?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+      "image": "https://m.media-amazon.com/images/I/41I8GVvO2XL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B00AJRKKI6?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "asin": "B08TPLKMYT",
@@ -135,17 +124,6 @@
       "url": "https://www.amazon.com/dp/B08TPLKMYT?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
-      "asin": "B07QD2TBX5",
-      "title": "Gaiam Acupressure Mat & Pillow Set, Neck, Shoulder & Back | Acupuncture-Style Stimulation | Neck, Shoulder & Back Tension | Multi-Point Pressure | Home Relaxation Use",
-      "price": 14.15,
-      "discount_pct": 53,
-      "merchant": "Amazon.com",
-      "category": "53% Off",
-      "source": "TechBargains",
-      "image": "https://m.media-amazon.com/images/I/51A2pV-fdcL._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B07QD2TBX5?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
       "asin": "B0BPRTCJTN",
       "title": "Honey Maid Graham Crackers, Gingerbread House Cookies, Original | 14.4 Oz, Pack of 3",
       "price": 6.74,
@@ -155,6 +133,17 @@
       "source": "TechBargains",
       "image": "https://m.media-amazon.com/images/I/51Ckg5uhLmL._SL500_.jpg",
       "url": "https://www.amazon.com/dp/B0BPRTCJTN?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "asin": "B07QD2TBX5",
+      "title": "Gaiam Acupressure Mat & Pillow Set, Neck, Shoulder & Back | Acupuncture-Style Stimulation | Neck, Shoulder & Back Tension | Multi-Point Pressure | Home Relaxation Use",
+      "price": 14.15,
+      "discount_pct": 53,
+      "merchant": "Amazon.com",
+      "category": "53% Off",
+      "source": "TechBargains",
+      "image": "https://m.media-amazon.com/images/I/51A2pV-fdcL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B07QD2TBX5?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "asin": "B0DRW88QG9",
@@ -168,6 +157,17 @@
       "url": "https://www.amazon.com/dp/B0DRW88QG9?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
+      "asin": "B07R8VW2CT",
+      "title": "Joseph Joseph Cupboard Store - Set of 4 Pot and Pan Lid Holders Self Adhesive Wall Mount Storage Organizer, Suitable for Lids Up to 9 in , 3M VHB Tape Included, Gray",
+      "price": 7.0,
+      "discount_pct": 50,
+      "merchant": "Amazon.com",
+      "category": "50% Off",
+      "source": "TechBargains",
+      "image": "https://m.media-amazon.com/images/I/31KqXpKApbL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B07R8VW2CT?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
       "asin": "B0C8PR4W22",
       "title": "Beats Studio Pro Over-Ear Headphones - 40H Battery, ANC - Black | USB-C Lossless Audio, Fast Fuel Charging, Great for Travel & Commuting, Foldable Design, Apple & Android Compatible",
       "price": 149.95,
@@ -177,17 +177,6 @@
       "source": "TechBargains",
       "image": "https://m.media-amazon.com/images/I/41BH74ZyJpL._SL500_.jpg",
       "url": "https://www.amazon.com/dp/B0C8PR4W22?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "asin": "B0DGRMXS9J",
-      "title": "De\u2019Longhi Dedica Maestro Espresso Machine with Milk Frother, 15-Bar Pump & Temperature Control - Barista Coffee Maker Kit for Espresso, Latte, Cappuccino & Iced Coffee - Italian Stainless Steel Design",
-      "price": 179.0,
-      "discount_pct": 49,
-      "merchant": "Amazon.com",
-      "category": "49% Off",
-      "source": "TechBargains",
-      "image": "https://m.media-amazon.com/images/I/41WA7wN-pLL._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B0DGRMXS9J?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "asin": "B004U3Y8SI",
@@ -212,17 +201,6 @@
       "url": "https://www.amazon.com/dp/B01LCYTTIG?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
-      "asin": "B07BKVN74D",
-      "title": "Farberware Stainless Steel Kitchen Shears Faux Wood Handle | Features Stainless Steel Blades, Stylish Faux Wood Handle, Ideal for Poultry & Herbs, All-Purpose Kitchen Use",
-      "price": 5.99,
-      "discount_pct": 45,
-      "merchant": "Amazon.com",
-      "category": "45% Off",
-      "source": "TechBargains",
-      "image": "https://m.media-amazon.com/images/I/31ezly0il4L._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B07BKVN74D?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
       "asin": "B0BV17VLYG",
       "title": "DEWALT 20V MAX Impact Driver, 1/4 Inch, Battery and Charger Included (DCF787D1)",
       "price": 98.99,
@@ -232,6 +210,17 @@
       "source": "TechBargains",
       "image": "https://m.media-amazon.com/images/I/41oQqwmQFOL._SL500_.jpg",
       "url": "https://www.amazon.com/dp/B0BV17VLYG?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "asin": "B0DSC47H9Z",
+      "title": "Garmin Instinct\u00ae 3 Solar, Rugged GPS Smartwatch, 50mm, Charcoal | Solar Charging, Rugged Design, Metal-Reinforced Bezel, 24/7 Health Monitoring, Built-In Flashlight",
+      "price": 249.99,
+      "discount_pct": 44,
+      "merchant": "Amazon.com",
+      "category": "44% Off",
+      "source": "TechBargains",
+      "image": "https://m.media-amazon.com/images/I/41-h6rPU3nL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B0DSC47H9Z?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "asin": "B0DSC8JF59",
@@ -268,7 +257,7 @@
     },
     {
       "asin": "B098JFR13L",
-      "title": "Logitech G Astro A10 Gen 2 Wired Gaming Headset - White/PS Edition | Cross-platform for PS5/4, Xbox S|X, Nintendo Switch, PC, 3.5mm jack, 32mm drivers, flip-to-mute mic, over-ear, A10 headset",
+      "title": "Logitech G Astro A10 Gen 2 Wired Gaming Headset - White/PS Edition | Cross-Platform for PS5/4, Xbox S|X, Nintendo Switch, PC, 3.5mm Jack, 32mm Drivers, flip-to-Mute mic, Over-Ear, A10 Headset",
       "price": 39.98,
       "discount_pct": 43,
       "merchant": "Amazon.com",
@@ -287,6 +276,17 @@
       "source": "TechBargains",
       "image": "https://m.media-amazon.com/images/I/415X+6tvqCL._SL500_.jpg",
       "url": "https://www.amazon.com/dp/B000052YLN?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "asin": "B00NU9MJYS",
+      "title": "MRS. MEYER'S CLEAN DAY Liquid Hand Soap, Lemon Verbena, 12.5 fl oz, 3 Pack | Moisturizing Liquid Hand Soap, Softens and Cleans Hands, Cruelty Free, Made with Essential Oils, Olive Oil, and Aloe Vera",
+      "price": 11.35,
+      "discount_pct": 42,
+      "merchant": "Amazon.com",
+      "category": "42% Off",
+      "source": "TechBargains",
+      "image": "https://m.media-amazon.com/images/I/51wLyi4y6HL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B00NU9MJYS?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "asin": "B0FXBY6BVL",
@@ -309,6 +309,17 @@
       "source": "TechBargains",
       "image": "https://m.media-amazon.com/images/I/41tfLoOug7L._SL500_.jpg",
       "url": "https://www.amazon.com/dp/B0C1KPXPM9?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "asin": "B0CX9CJY9N",
+      "title": "LG S95TR 9.1.5 ch. Home Theater Soundbar Up-Firing Wireless Rear Speakers | Dolby Atmos, DTS:X, Wow Orchestra, Wow Interface, AI Room Calibration, 3D Spatial Sound, Wireless Subwoofer",
+      "price": 963.23,
+      "discount_pct": 40,
+      "merchant": "Amazon.com",
+      "category": "40% Off",
+      "source": "TechBargains",
+      "image": "https://m.media-amazon.com/images/I/21q0muh6-SL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B0CX9CJY9N?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "asin": "B0GTRV78C1",
