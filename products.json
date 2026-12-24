@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23 17:47 UTC",
-  "count": 30,
+  "updated_at": "2026-12-24 17:37 UTC",
+  "count": 34,
   "items": [
     {
       "asin": "B0BKB4JT91",
@@ -23,17 +23,6 @@
       "source": "TechBargains",
       "image": "https://m.media-amazon.com/images/I/51IAmsyq5VL._SL500_.jpg",
       "url": "https://www.amazon.com/dp/B01IMYIUTI?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "asin": "B00486GE48",
-      "title": "National Tree Company 7.5ft Unlit Dunhill Fir Artificial Christmas Tree | 2,514 Tips, Includes Stand, Green",
-      "price": 85.0,
-      "discount_pct": 74,
-      "merchant": "Amazon.com",
-      "category": "74% Off",
-      "source": "TechBargains",
-      "image": "https://m.media-amazon.com/images/I/41osLatDcqL._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B00486GE48?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "asin": "B0D7MY1FVZ",
@@ -91,26 +80,15 @@
       "url": "https://www.amazon.com/dp/B0GMS6RL71?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
-      "asin": "B01GH5KNR6",
-      "title": "Under Armour Men's Tech Golf Polo , Black (001)/Graphite, Large",
-      "price": 17.81,
-      "discount_pct": 60,
-      "merchant": "Amazon.com",
-      "category": "60% Off",
-      "source": "TechBargains",
-      "image": "https://m.media-amazon.com/images/I/31mS7vJ1XVL._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B01GH5KNR6?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "asin": "B00AJRKKI6",
-      "title": "Simply Organic Whole Cloves, 2.05 Ounce | Hand-Selected, Intensely Aromatic & Richly Flavored, Non GMO, Non ETO",
-      "price": 4.76,
+      "asin": "B00NU9MJYS",
+      "title": "MRS. MEYER'S CLEAN DAY Liquid Hand Soap, Lemon Verbena, 12.5 fl oz, 3 Pack | Moisturizing Liquid Hand Soap, Softens and Cleans Hands, Cruelty Free, Made with Essential Oils, Olive Oil, and Aloe Vera",
+      "price": 8.16,
       "discount_pct": 58,
       "merchant": "Amazon.com",
       "category": "58% Off",
       "source": "TechBargains",
-      "image": "https://m.media-amazon.com/images/I/41I8GVvO2XL._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B00AJRKKI6?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+      "image": "https://m.media-amazon.com/images/I/51wLyi4y6HL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B00NU9MJYS?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "asin": "B08TPLKMYT",
@@ -124,6 +102,61 @@
       "url": "https://www.amazon.com/dp/B08TPLKMYT?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
+      "asin": "B01N1N6FMZ",
+      "title": "MRS. MEYER'S CLEAN DAY Liquid Hand Soap, Lavender, 12.5 fl oz, 3 Pack | Moisturizing Liquid Hand Soap, Softens and Cleans Hands, Cruelty Free, Made with Essential Oils, Olive Oil, and Aloe Vera",
+      "price": 8.4,
+      "discount_pct": 57,
+      "merchant": "Amazon.com",
+      "category": "57% Off",
+      "source": "TechBargains",
+      "image": "https://m.media-amazon.com/images/I/51u9q2JyhdL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B01N1N6FMZ?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "asin": "B0CLSW18LT",
+      "title": "Columbia Men's Glennaker Lake II Rain Jacket, Black/City Grey, X-Large | Why We Like The Columbia Glennaker Lake II Rain Jacket",
+      "price": 31.5,
+      "discount_pct": 55,
+      "merchant": "Amazon.com",
+      "category": "55% Off",
+      "source": "TechBargains",
+      "image": "https://m.media-amazon.com/images/I/31PfT8YqjCL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B0CLSW18LT?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "asin": "B07MH8K6M4",
+      "title": "BOSCH ITP2R21B 10-Pack 1 In. Phillips/Square #2 Impact Tough Screwdriving Insert Bits",
+      "price": 4.21,
+      "discount_pct": 55,
+      "merchant": "Amazon.com",
+      "category": "55% Off",
+      "source": "TechBargains",
+      "image": "https://m.media-amazon.com/images/I/51dc-N1kJgL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B07MH8K6M4?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "asin": "B07LD4XXHQ",
+      "title": "Amazon Brand - Wickedly Prime Mustard, White Wine Jalapeno, 11.75 Ounce | Jalapeno Mustard",
+      "price": 2.06,
+      "discount_pct": 54,
+      "merchant": "Amazon.com",
+      "category": "54% Off",
+      "source": "TechBargains",
+      "image": "https://m.media-amazon.com/images/I/41gZnKX7VoL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B07LD4XXHQ?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "asin": "B0BMF8XNN1",
+      "title": "BOSCH GCM18V-12SDN PROFACTOR\u2122 18V 12 In. Dual-Bevel Slide Miter Saw (Bare Tool)",
+      "price": 329.0,
+      "discount_pct": 54,
+      "merchant": "Amazon.com",
+      "category": "54% Off",
+      "source": "TechBargains",
+      "image": "https://m.media-amazon.com/images/I/41vyohiQlGL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B0BMF8XNN1?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
       "asin": "B0BPRTCJTN",
       "title": "Honey Maid Graham Crackers, Gingerbread House Cookies, Original | 14.4 Oz, Pack of 3",
       "price": 6.74,
@@ -135,26 +168,26 @@
       "url": "https://www.amazon.com/dp/B0BPRTCJTN?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
-      "asin": "B07QD2TBX5",
-      "title": "Gaiam Acupressure Mat & Pillow Set, Neck, Shoulder & Back | Acupuncture-Style Stimulation | Neck, Shoulder & Back Tension | Multi-Point Pressure | Home Relaxation Use",
-      "price": 14.15,
-      "discount_pct": 53,
-      "merchant": "Amazon.com",
-      "category": "53% Off",
-      "source": "TechBargains",
-      "image": "https://m.media-amazon.com/images/I/51A2pV-fdcL._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B07QD2TBX5?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "asin": "B0DRW88QG9",
-      "title": "LEGO Christmas Table Decoration 40743 | Building Toy for Girls & Boys, Ages 12+, 433 Pieces, Christmas Craft & Decor, Holiday Gift for Families",
-      "price": 19.59,
+      "asin": "B00IJ0ALYS",
+      "title": "DEWALT 20V MAX Cordless Drill and Impact Driver (DCK240C2) | Power Tool Combo Kit, Includes 2 Batteries, Charger and Bag",
+      "price": 115.95,
       "discount_pct": 51,
       "merchant": "Amazon.com",
       "category": "51% Off",
       "source": "TechBargains",
-      "image": "https://m.media-amazon.com/images/I/51KllGdLWtL._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B0DRW88QG9?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+      "image": "https://m.media-amazon.com/images/I/51lJR91RS+L._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B00IJ0ALYS?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "asin": "B0HBBPMZKZ",
+      "title": "ECOVACS DEEBOT X12 OMNICYCLONE Robot Vacuum and Mop, FocusJet Pre-Spray | OZMO Roller 3.0, 22,000Pa BLAST Suction, Auto Carpet Shield, Bagless Station, ZeroTangle 4.0, PowerBoost Charging",
+      "price": 748.99,
+      "discount_pct": 50,
+      "merchant": "Amazon.com",
+      "category": "50% Off",
+      "source": "TechBargains",
+      "image": "https://m.media-amazon.com/images/I/41YiHumy8kL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B0HBBPMZKZ?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "asin": "B07R8VW2CT",
@@ -190,17 +223,6 @@
       "url": "https://www.amazon.com/dp/B004U3Y8SI?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
-      "asin": "B01LCYTTIG",
-      "title": "MRS. MEYER'S CLEAN DAY Multi-Surface Cleaner, Peppermint, 16 fl oz | Removes Dirt and Freshens Surfaces, Everyday Use, All-Purpose Cleaner, Cruelty Free, Made with Essential Oils",
-      "price": 3.1,
-      "discount_pct": 48,
-      "merchant": "Amazon.com",
-      "category": "48% Off",
-      "source": "TechBargains",
-      "image": "https://m.media-amazon.com/images/I/31cH2spIPsL._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B01LCYTTIG?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
       "asin": "B0BV17VLYG",
       "title": "DEWALT 20V MAX Impact Driver, 1/4 Inch, Battery and Charger Included (DCF787D1)",
       "price": 98.99,
@@ -223,26 +245,15 @@
       "url": "https://www.amazon.com/dp/B0DSC47H9Z?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
-      "asin": "B0DSC8JF59",
-      "title": "Garmin Instinct\u00ae 3 AMOLED, Rugged GPS Smartwatch, 45mm, Black | Bright AMOLED Display, Rugged Design, Metal-Reinforced Bezel, 24/7 Health Monitoring, Built-In Flashlight",
-      "price": 249.99,
+      "asin": "B0D14YJVN8",
+      "title": "Old El Paso Taco Sauce - Creamy Queso Dip, 9 oz. (Pack of 2)",
+      "price": 4.2,
       "discount_pct": 44,
       "merchant": "Amazon.com",
       "category": "44% Off",
       "source": "TechBargains",
-      "image": "https://m.media-amazon.com/images/I/41-2cfRy7NL._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B0DSC8JF59?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "asin": "B001TSJQVQ",
-      "title": "Nature Made Multivitamin for Men Over 50, Mens Multivitamins, 90 Tablets | Mens Multivitamins 50 Plus for Daily Nutritional Support, Nature Made Multi Vitamins, 90 Day Supply",
-      "price": 7.69,
-      "discount_pct": 43,
-      "merchant": "Amazon.com",
-      "category": "43% Off",
-      "source": "TechBargains",
-      "image": "https://m.media-amazon.com/images/I/4196lXh1b1L._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B001TSJQVQ?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+      "image": "https://m.media-amazon.com/images/I/51rFr8J6gZL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B0D14YJVN8?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "asin": "B0009H519Y",
@@ -256,6 +267,28 @@
       "url": "https://www.amazon.com/dp/B0009H519Y?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
+      "asin": "B01FBW3UNA",
+      "title": "Progresso Chicken Broth, Classic, Gluten Free, 32 oz | No Msg, No Artificial Flavors or Preservatives, Fat Free, Tasty in Soups, Sauces & Slow Cooker Recipes",
+      "price": 1.0,
+      "discount_pct": 43,
+      "merchant": "Amazon.com",
+      "category": "43% Off",
+      "source": "TechBargains",
+      "image": "https://m.media-amazon.com/images/I/41W+biLhLRL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B01FBW3UNA?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "asin": "B001TSJQVQ",
+      "title": "Nature Made Multivitamin for Men Over 50, Mens Multivitamins, 90 Tablets | Mens Multivitamins 50 Plus for Daily Nutritional Support, Nature Made Multi Vitamins, 90 Day Supply",
+      "price": 7.69,
+      "discount_pct": 43,
+      "merchant": "Amazon.com",
+      "category": "43% Off",
+      "source": "TechBargains",
+      "image": "https://m.media-amazon.com/images/I/4196lXh1b1L._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B001TSJQVQ?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
       "asin": "B098JFR13L",
       "title": "Logitech G Astro A10 Gen 2 Wired Gaming Headset - White/PS Edition | Cross-Platform for PS5/4, Xbox S|X, Nintendo Switch, PC, 3.5mm Jack, 32mm Drivers, flip-to-Mute mic, Over-Ear, A10 Headset",
       "price": 39.98,
@@ -265,39 +298,6 @@
       "source": "TechBargains",
       "image": "https://m.media-amazon.com/images/I/41nZKI6MkML._SL500_.jpg",
       "url": "https://www.amazon.com/dp/B098JFR13L?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "asin": "B000052YLN",
-      "title": "Neutrogena Original Transparent Facial Cleansing Bar, 3.5 oz | Fragrance-Free Glycerin Face Wash Bar Soap for Gentle Daily Cleansing, Hypoallergenic & Dye-Free Pure Facial Soap",
-      "price": 1.97,
-      "discount_pct": 42,
-      "merchant": "Amazon.com",
-      "category": "42% Off",
-      "source": "TechBargains",
-      "image": "https://m.media-amazon.com/images/I/415X+6tvqCL._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B000052YLN?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "asin": "B00NU9MJYS",
-      "title": "MRS. MEYER'S CLEAN DAY Liquid Hand Soap, Lemon Verbena, 12.5 fl oz, 3 Pack | Moisturizing Liquid Hand Soap, Softens and Cleans Hands, Cruelty Free, Made with Essential Oils, Olive Oil, and Aloe Vera",
-      "price": 11.35,
-      "discount_pct": 42,
-      "merchant": "Amazon.com",
-      "category": "42% Off",
-      "source": "TechBargains",
-      "image": "https://m.media-amazon.com/images/I/51wLyi4y6HL._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B00NU9MJYS?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "asin": "B0FXBY6BVL",
-      "title": "Chefman CraftBrew Espresso Machine, 15-Bar Pump Digital Espresso Maker w/Steam Wand for Latte & Cappuccino, Compact Espresso Coffee Machine w/ 1.5L Removable Water Reservoir - Stainless Black",
-      "price": 74.99,
-      "discount_pct": 42,
-      "merchant": "Amazon.com",
-      "category": "42% Off",
-      "source": "TechBargains",
-      "image": "https://m.media-amazon.com/images/I/41QsbdGL4OL._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B0FXBY6BVL?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "asin": "B0C1KPXPM9",
@@ -311,15 +311,59 @@
       "url": "https://www.amazon.com/dp/B0C1KPXPM9?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
-      "asin": "B0CX9CJY9N",
-      "title": "LG S95TR 9.1.5 ch. Home Theater Soundbar Up-Firing Wireless Rear Speakers | Dolby Atmos, DTS:X, Wow Orchestra, Wow Interface, AI Room Calibration, 3D Spatial Sound, Wireless Subwoofer",
-      "price": 963.23,
+      "asin": "B000052YLN",
+      "title": "Neutrogena Original Transparent Facial Cleansing Bar, 3.5 oz | Fragrance-Free Glycerin Face Wash Bar Soap for Gentle Daily Cleansing, Hypoallergenic & Dye-Free Pure Facial Soap",
+      "price": 1.97,
+      "discount_pct": 42,
+      "merchant": "Amazon.com",
+      "category": "42% Off",
+      "source": "TechBargains",
+      "image": "https://m.media-amazon.com/images/I/415X+6tvqCL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B000052YLN?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "asin": "B0FXBY6BVL",
+      "title": "Chefman CraftBrew Espresso Machine, 15-Bar Pump Digital Espresso Maker w/Steam Wand for Latte & Cappuccino, Compact Espresso Coffee Machine w/ 1.5L Removable Water Reservoir - Stainless Black",
+      "price": 74.99,
+      "discount_pct": 42,
+      "merchant": "Amazon.com",
+      "category": "42% Off",
+      "source": "TechBargains",
+      "image": "https://m.media-amazon.com/images/I/41QsbdGL4OL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B0FXBY6BVL?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "asin": "B0F9S8YJV8",
+      "title": "Gyroor G13 All-Terrain Hoverboard with Bluetooth & LED Lights Gift,Pink",
+      "price": 125.99,
       "discount_pct": 40,
       "merchant": "Amazon.com",
       "category": "40% Off",
       "source": "TechBargains",
-      "image": "https://m.media-amazon.com/images/I/21q0muh6-SL._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B0CX9CJY9N?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+      "image": "https://m.media-amazon.com/images/I/41qbxLne8sL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B0F9S8YJV8?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "asin": "B0D4RF55QK",
+      "title": "Razer DeathAdder V3 HyperSpeed Ergonomic Wireless Gaming Mouse, 55g, Black | Lightweight, Focus X 26K Optical Sensor, Optical Switches Gen-3, HyperSpeed Wireless, Up to 100 Hr Battery, USB-C Charging",
+      "price": 59.99,
+      "discount_pct": 40,
+      "merchant": "Amazon.com",
+      "category": "40% Off",
+      "source": "TechBargains",
+      "image": "https://m.media-amazon.com/images/I/31D4dnvCXtL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B0D4RF55QK?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "asin": "B0HJB5DWPB",
+      "title": "Apple iPhone 18 Pro Silicone Case with MagSafe - Olive \u200b\u200b\u200b\u200b\u200b\u200b\u200b | Lightweight Phone Case, Wireless Charging Compatible, Smooth Matte Finish",
+      "price": 29.33,
+      "discount_pct": 40,
+      "merchant": "Amazon.com",
+      "category": "40% Off",
+      "source": "TechBargains",
+      "image": "https://m.media-amazon.com/images/I/31LITrQFSRL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B0HJB5DWPB?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "asin": "B0GTRV78C1",
