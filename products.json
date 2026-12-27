@@ -1,28 +1,17 @@
 {
-  "updated_at": "2026-12-26 16:48 UTC",
-  "count": 31,
+  "updated_at": "2026-12-27 17:19 UTC",
+  "count": 30,
   "items": [
     {
-      "asin": "B08H6849V3",
-      "title": "Amazon Grocery, Ground Mustard, 16 Oz",
-      "price": 2.81,
-      "discount_pct": 67,
+      "asin": "B0D7MY1FVZ",
+      "title": "DOCKERS Mens Easedale Dress Casual Lace Up Oxford Shoe Cognac",
+      "price": 29.98,
+      "discount_pct": 60,
       "merchant": "Amazon.com",
-      "category": "67% Off",
+      "category": "60% Off",
       "source": "TechBargains",
-      "image": "https://m.media-amazon.com/images/I/31gwTWwY97L._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B08H6849V3?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "asin": "B00JB8Q056",
-      "title": "Levi's\u00ae Washed Cotton Four-Pocket Shortie with Zip Out Fleece Hood Black LG | Men's, 100% Cotton, Sherpa Lined, Zip-Out Hood, Snap Cuffs, Multiple Pockets, Outdoor",
-      "price": 74.99,
-      "discount_pct": 63,
-      "merchant": "Amazon.com",
-      "category": "63% Off",
-      "source": "TechBargains",
-      "image": "https://m.media-amazon.com/images/I/41vSQdIfnHL._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B00JB8Q056?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+      "image": "https://m.media-amazon.com/images/I/31RX2bJsT+L._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B0D7MY1FVZ?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "asin": "B09Y9G25CY",
@@ -47,26 +36,26 @@
       "url": "https://www.amazon.com/dp/B0GMS6RL71?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
-      "asin": "B0CJ5RFWBS",
-      "title": "S'well Stainless Steel Water Bottle 17 oz Ocean Marble | Keeps Drinks Cold 36h & Hot 18h, Triple-Layer Vacuum Insulation, Ideal for Travel & Commuting, Reusable & BPA-Free",
-      "price": 10.0,
-      "discount_pct": 59,
+      "asin": "B00AJRKKI6",
+      "title": "Simply Organic Whole Cloves, 2.05 Ounce | Hand-Selected, Intensely Aromatic & Richly Flavored, Non GMO, Non ETO",
+      "price": 4.76,
+      "discount_pct": 58,
       "merchant": "Amazon.com",
-      "category": "59% Off",
+      "category": "58% Off",
       "source": "TechBargains",
-      "image": "https://m.media-amazon.com/images/I/31uNXtISZlL._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B0CJ5RFWBS?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+      "image": "https://m.media-amazon.com/images/I/41I8GVvO2XL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B00AJRKKI6?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
-      "asin": "B0CXR5Z857",
-      "title": "Jif To Go Peanut Butter & Chocolate Flavored Spread, 48 (1.1oz) Single Cups | 6 boxes with 8 (1.1-oz.) single-serve cups, 48 total cups, Sugar content lowered from 21g to 9g/serving, See nutrition info",
-      "price": 9.23,
-      "discount_pct": 54,
+      "asin": "B00NU9MJYS",
+      "title": "MRS. MEYER'S CLEAN DAY Liquid Hand Soap, Lemon Verbena, 12.5 fl oz, 3 Pack | Moisturizing Liquid Hand Soap, Softens and Cleans Hands, Cruelty Free, Made with Essential Oils, Olive Oil, and Aloe Vera",
+      "price": 8.16,
+      "discount_pct": 58,
       "merchant": "Amazon.com",
-      "category": "54% Off",
+      "category": "58% Off",
       "source": "TechBargains",
-      "image": "https://m.media-amazon.com/images/I/41ryffLmpEL._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B0CXR5Z857?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+      "image": "https://m.media-amazon.com/images/I/51wLyi4y6HL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B00NU9MJYS?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "asin": "B0BMF8XNN1",
@@ -89,6 +78,28 @@
       "source": "TechBargains",
       "image": "https://m.media-amazon.com/images/I/51Ckg5uhLmL._SL500_.jpg",
       "url": "https://www.amazon.com/dp/B0BPRTCJTN?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "asin": "B0CXR5Z857",
+      "title": "Jif To Go Peanut Butter & Chocolate Flavored Spread, 48 (1.1oz) Single Cups | 6 boxes with 8 (1.1-oz.) single-serve cups, 48 total cups, Sugar content lowered from 21g to 9g/serving, See nutrition info",
+      "price": 9.23,
+      "discount_pct": 52,
+      "merchant": "Amazon.com",
+      "category": "52% Off",
+      "source": "TechBargains",
+      "image": "https://m.media-amazon.com/images/I/41ryffLmpEL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B0CXR5Z857?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "asin": "B07LD4XXHQ",
+      "title": "Amazon Brand - Wickedly Prime Mustard, White Wine Jalapeno, 11.75 Ounce | Jalapeno Mustard",
+      "price": 2.15,
+      "discount_pct": 52,
+      "merchant": "Amazon.com",
+      "category": "52% Off",
+      "source": "TechBargains",
+      "image": "https://m.media-amazon.com/images/I/41gZnKX7VoL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B07LD4XXHQ?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "asin": "B08TPLKMYT",
@@ -146,28 +157,6 @@
       "url": "https://www.amazon.com/dp/B07R8VW2CT?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
-      "asin": "B0C8PR4W22",
-      "title": "Beats Studio Pro Over-Ear Headphones - 40H Battery, ANC - Black | USB-C Lossless Audio, Fast Fuel Charging, Great for Travel & Commuting, Foldable Design, Apple & Android Compatible",
-      "price": 149.95,
-      "discount_pct": 50,
-      "merchant": "Amazon.com",
-      "category": "50% Off",
-      "source": "TechBargains",
-      "image": "https://m.media-amazon.com/images/I/41BH74ZyJpL._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B0C8PR4W22?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "asin": "B07LD4XXHQ",
-      "title": "Amazon Brand - Wickedly Prime Mustard, White Wine Jalapeno, 11.75 Ounce | Jalapeno Mustard",
-      "price": 2.33,
-      "discount_pct": 48,
-      "merchant": "Amazon.com",
-      "category": "48% Off",
-      "source": "TechBargains",
-      "image": "https://m.media-amazon.com/images/I/41gZnKX7VoL._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B07LD4XXHQ?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
       "asin": "B004U3Y8SI",
       "title": "Nature Made Vitamin D3 1000 IU (25 mcg) Softgels, One Per Day, 180 Count | Vitamin D Supplement for Immune, Bone, Teeth and Muscle Health Support, 180 Day Supply",
       "price": 6.46,
@@ -179,6 +168,17 @@
       "url": "https://www.amazon.com/dp/B004U3Y8SI?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
+      "asin": "B0C8PR4W22",
+      "title": "Beats Studio Pro Over-Ear Headphones - 40H Battery, ANC - Black | USB-C Lossless Audio, Fast Fuel Charging, Great for Travel & Commuting, Foldable Design, Apple & Android Compatible",
+      "price": 159.99,
+      "discount_pct": 47,
+      "merchant": "Amazon.com",
+      "category": "47% Off",
+      "source": "TechBargains",
+      "image": "https://m.media-amazon.com/images/I/41BH74ZyJpL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B0C8PR4W22?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
       "asin": "B07CTXRKH8",
       "title": "Fit & Fresh Cool Coolers XL Slim Ice Packs, Quick Freeze Reusable Ice Packs for Lunch Boxes & Coolers, Long-Lasting, Space Saving Cooler Ice Packs, Blue, 4Pk",
       "price": 6.97,
@@ -188,6 +188,17 @@
       "source": "TechBargains",
       "image": "https://m.media-amazon.com/images/I/41bcLpXAcML._SL500_.jpg",
       "url": "https://www.amazon.com/dp/B07CTXRKH8?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "asin": "B0BV17VLYG",
+      "title": "DEWALT 20V MAX Impact Driver, 1/4 Inch, Battery and Charger Included (DCF787D1)",
+      "price": 98.99,
+      "discount_pct": 45,
+      "merchant": "Amazon.com",
+      "category": "45% Off",
+      "source": "TechBargains",
+      "image": "https://m.media-amazon.com/images/I/41oQqwmQFOL._SL500_.jpg",
+      "url": "https://www.amazon.com/dp/B0BV17VLYG?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "asin": "B0DSC47H9Z",
@@ -243,28 +254,6 @@
       "source": "TechBargains",
       "image": "https://m.media-amazon.com/images/I/41tfLoOug7L._SL500_.jpg",
       "url": "https://www.amazon.com/dp/B0C1KPXPM9?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "asin": "B00NU9MJYS",
-      "title": "MRS. MEYER'S CLEAN DAY Liquid Hand Soap, Lemon Verbena, 12.5 fl oz, 3 Pack | Moisturizing Liquid Hand Soap, Softens and Cleans Hands, Cruelty Free, Made with Essential Oils, Olive Oil, and Aloe Vera",
-      "price": 11.24,
-      "discount_pct": 42,
-      "merchant": "Amazon.com",
-      "category": "42% Off",
-      "source": "TechBargains",
-      "image": "https://m.media-amazon.com/images/I/51wLyi4y6HL._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B00NU9MJYS?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "asin": "B000052YLN",
-      "title": "Neutrogena Original Transparent Facial Cleansing Bar, 3.5 oz | Fragrance-Free Glycerin Face Wash Bar Soap for Gentle Daily Cleansing, Hypoallergenic & Dye-Free Pure Facial Soap",
-      "price": 1.97,
-      "discount_pct": 42,
-      "merchant": "Amazon.com",
-      "category": "42% Off",
-      "source": "TechBargains",
-      "image": "https://m.media-amazon.com/images/I/415X+6tvqCL._SL500_.jpg",
-      "url": "https://www.amazon.com/dp/B000052YLN?tag=razorreserve-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "asin": "B0GPS3SYT3",
