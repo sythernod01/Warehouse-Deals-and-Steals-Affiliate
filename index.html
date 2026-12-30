@@ -110,6 +110,51 @@
       background: var(--fb-blue-hover);
     }
 
+    /* Top Nav */
+    .top-nav {
+      background: #f9fafb;
+      border-top: 1px solid var(--border);
+    }
+    .top-nav-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 8px 20px;
+      display: flex;
+      gap: 20px;
+      overflow-x: auto;
+    }
+    .top-nav a {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--muted);
+      text-decoration: none;
+      white-space: nowrap;
+      padding: 4px 0;
+      border-bottom: 2px solid transparent;
+    }
+    .top-nav a:hover,
+    .top-nav a.active {
+      color: var(--text);
+      border-bottom-color: var(--accent-dark);
+    }
+    .cat-intro {
+      max-width: 1200px;
+      width: 100%;
+      margin: 20px auto 0;
+      padding: 0 20px;
+    }
+    .cat-intro h2 {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+    .cat-intro p {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-top: 4px;
+      max-width: 720px;
+    }
+
     /* Controls */
     .controls {
       max-width: 1200px;
@@ -269,134 +314,4 @@
       font-weight: 700;
       color: var(--text);
       line-height: 1.35;
-      display: -webkit-box;
-      -webkit-line-clamp: 3;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-    }
-
-    .card-note {
-      font-size: 0.8rem;
-      color: var(--muted);
-    }
-
-    .price-row {
-      margin-top: auto;
-      padding-top: 8px;
-      display: flex;
-      align-items: baseline;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    .price-current {
-      font-size: 1.25rem;
-      font-weight: 800;
-      color: var(--text);
-    }
-
-    .price-original {
-      font-size: 0.85rem;
-      color: var(--muted);
-      text-decoration: line-through;
-    }
-
-    .card-btn {
-      display: block;
-      width: 100%;
-      text-align: center;
-      margin-top: 10px;
-      padding: 10px 14px;
-      background: var(--primary);
-      color: #ffffff;
-      text-decoration: none;
-      font-size: 0.88rem;
-      font-weight: 600;
-      border-radius: 10px;
-      transition: background 0.15s ease;
-    }
-
-    .card-btn:hover {
-      background: var(--primary-hover);
-    }
-
-    .empty-state {
-      grid-column: 1 / -1;
-      text-align: center;
-      padding: 48px 20px;
-      background: #ffffff;
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      color: var(--muted);
-    }
-
-    /* Footer */
-    footer {
-      background: #ffffff;
-      border-top: 1px solid var(--border);
-      padding: 24px 20px;
-      font-size: 0.8rem;
-      color: var(--muted);
-    }
-
-    .footer-inner {
-      max-width: 1200px;
-      margin: 0 auto;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      text-align: center;
-    }
-  </style>
-</head>
-<body>
-  <header>
-    <div class="header-inner">
-      <div class="brand">
-        <h1>Warehouse <span>Deals &amp; Steals</span></h1>
-        <p class="subtitle">Curated Amazon Finds, Price Drops &amp; Daily Deals</p>
-        <p class="disclosure-top">As an Amazon Associate I earn from qualifying purchases.</p>
-      </div>
-      <a class="fb-btn" href="https://www.facebook.com/groups/WarehouseDealsandStealsand" target="_blank" rel="noopener noreferrer">
-        Join Our Facebook Group
-      </a>
-    </div>
-  </header>
-
-  <section class="controls">
-    <div class="search-box">
-      <input type="search" id="searchInput" placeholder="Search deals (e.g., Garmin, Kitchen, Tools)..." aria-label="Search deals" />
-    </div>
-    <div class="filters" id="priceFilters">
-      <button class="filter-btn active" data-max="all">All Prices</button>
-      <button class="filter-btn" data-max="25">Under $25</button>
-      <button class="filter-btn" data-max="50">Under $50</button>
-      <button class="filter-btn" data-max="100">Under $100</button>
-      <button class="filter-btn" data-max="over100">$100+</button>
-    </div>
-  </section>
-
-  <div class="meta-bar">
-    <span id="dealCount">Loading deals…</span>
-    <span id="lastUpdated">Prices &amp; availability are accurate as of the time posted and may change.</span>
-  </div>
-
-  <main>
-    <div class="grid" id="dealsGrid">
-      <div class="empty-state">Loading curated deals…</div>
-    </div>
-  </main>
-
-  <footer>
-    <div class="footer-inner">
-      <p><strong>Amazon Associates Disclosure:</strong> As an Amazon Associate I earn from qualifying purchases.</p>
-      <p>Product prices and availability are accurate as of the date/time indicated and are subject to change. Any price and availability information displayed on Amazon at the time of purchase will apply to the purchase of this product.</p>
-    </div>
-  </footer>
-
-  <script>
-    let allDeals = [];
-    let activePriceFilter = 'all';
-
-    function formatCurrency(val) {
-      const num = parseFloat(String(val ||
+      display: -webkit-
